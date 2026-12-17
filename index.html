@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ping Pong — History, Champions, Competitions & Physics</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#top" class="logo">
+        <span class="logo-dot"></span> PING PONG <span class="logo-accent">LAB</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#history">History</a>
+        <a href="#champions">Champions</a>
+        <a href="#competitions">Competitions</a>
+        <a href="#physics">Physics</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill">Sport Meets Aerodynamics</span>
+        <h1>The Art, Glory &amp; Physics of <span class="text-accent">Table Tennis</span></h1>
+        <p>
+          From Victorian parlor rooms to 150-revolution-per-second Olympic rallies, explore the
+          evolution, greatest champions, global tournaments, and real-time spin physics behind
+          the fastest racket sport on Earth.
+        </p>
+        <div class="hero-actions">
+          <a href="#physics" class="btn btn-primary">Launch Physics Simulator</a>
+          <a href="#champions" class="btn btn-outline">Meet the Champions</a>
+        </div>
+      </div>
+
+      <!-- Quick Editable Sport Facts -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <h3>2.7 g</h3>
+          <p>Official 40+ mm Ball Mass</p>
+        </div>
+        <div class="stat-card">
+          <h3>150+ rps</h3>
+          <p>Pro Topspin Rotation Speed</p>
+        </div>
+        <div class="stat-card">
+          <h3>2.74 m</h3>
+          <p>Regulation Table Length</p>
+        </div>
+        <div class="stat-card">
+          <h3>1988</h3>
+          <p>Olympic Games Debut</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HISTORY SECTION ================= -->
+  <section id="history" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Timeline</span>
+        <h2>History of Ping Pong</h2>
+        <p>How a rainy-day indoor pastime transformed into a high-tech Olympic discipline.</p>
+      </div>
+      <!-- Populated automatically from SITE_DATA.history in script.js -->
+      <div id="historyTimeline" class="timeline"></div>
+    </div>
+  </section>
+
+  <!-- ================= CHAMPIONS SECTION ================= -->
+  <section id="champions" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hall of Fame</span>
+        <h2>Iconic Champions</h2>
+        <p>Legends who defined eras and modern stars pushing speed and spin to new limits.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" id="championFilters">
+        <button class="filter-btn active" data-filter="all">All Champions</button>
+        <button class="filter-btn" data-filter="legend">All-Time Legends</button>
+        <button class="filter-btn" data-filter="modern">Modern Era</button>
+      </div>
+
+      <!-- Populated automatically from SITE_DATA.champions in script.js -->
+      <div id="championsGrid" class="card-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= COMPETITIONS SECTION ================= -->
+  <section id="competitions" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Global Stage</span>
+        <h2>Major Competitions</h2>
+        <p>The tournaments that decide world rankings and the coveted Career Grand Slam.</p>
+      </div>
+      <!-- Populated automatically from SITE_DATA.competitions in script.js -->
+      <div id="competitionsGrid" class="card-grid two-col"></div>
+    </div>
+  </section>
+
+  <!-- ================= PHYSICS SECTION ================= -->
+  <section id="physics" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Science of Spin</span>
+        <h2>The Physics of Ping Pong</h2>
+        <p>
+          Because a table tennis ball is ultra-light (2.7 g), air drag and the
+          <strong>Magnus Effect</strong> dominate its flight path far more than in tennis or soccer.
+        </p>
+      </div>
+
+      <!-- Interactive Magnus Effect Simulator -->
+      <div class="simulator-box">
+        <div class="sim-header">
+          <div>
+            <h3>Interactive Spin &amp; Trajectory Lab</h3>
+            <p class="sim-subtitle">Compare a spinning shot (solid) against a zero-spin shot (dashed).</p>
+          </div>
+          <div class="preset-group">
+            <button class="preset-btn" data-preset="topspin">Heavy Topspin</button>
+            <button class="preset-btn" data-preset="backspin">Backspin Chop</button>
+            <button class="preset-btn" data-preset="smash">Flat Smash</button>
+          </div>
+        </div>
+
+        <canvas id="physicsCanvas" width="900" height="360"></canvas>
+
+        <div class="sim-controls">
+          <div class="control-group">
+            <label for="speedSlider">Launch Speed: <strong id="speedValue">14 m/s</strong></label>
+            <input type="range" id="speedSlider" min="6" max="28" step="0.5" value="14" />
+          </div>
+
+          <div class="control-group">
+            <label for="spinSlider">Spin Rate: <strong id="spinValue">+60 rps (Topspin)</strong></label>
+            <input type="range" id="spinSlider" min="-100" max="120" step="5" value="60" />
+          </div>
+
+          <div class="control-group">
+            <label for="angleSlider">Launch Angle: <strong id="angleValue">10°</strong></label>
+            <input type="range" id="angleSlider" min="-5" max="30" step="1" value="10" />
+          </div>
+        </div>
+
+        <div class="sim-readout" id="simReadout"></div>
+      </div>
+
+      <!-- Physics Concepts Cards (Populated from SITE_DATA.physics in script.js) -->
+      <div id="physicsGrid" class="card-grid two-col" style="margin-top: 2.5rem;"></div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p><strong>Ping Pong Lab</strong> — Built with clean HTML, CSS &amp; JavaScript.</p>
+      <p class="muted">Tip: Edit <code>SITE_DATA</code> in <code>script.js</code> to customize any text or add players.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
