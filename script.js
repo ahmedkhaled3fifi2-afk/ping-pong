@@ -104,6 +104,14 @@ const SITE_DATA = {
       era: "Modern Era",
       titles: "2025 World Singles Champion • Olympic Gold",
       bio: "Captured his maiden World Men's Singles title in Doha 2025, blending left-handed angles with lightning-fast third-ball attacks."
+    },
+    {
+      name: "Hana Goda",
+      country: "Egypt",
+      category: "modern",
+      era: "Modern Era",
+      titles: "ITTF World Youth Champion, ITTF Africa Cup Champion",
+      bio: "Hana Goda is a 19 years old Egyptian table tennis player and Africa's highest-ranked female player"
     }
   ],
 

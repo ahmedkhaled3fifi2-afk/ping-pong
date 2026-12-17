@@ -9,16 +9,16 @@
   --bg-card: #16223b;          /* Card surface */
   --border-color: #243556;     /* Subtle court-line border */
 
-  --text-main: #f1f5f9;        /* Primary light text */
-  --text-muted: #94a3b8;       /* Secondary muted text */
+  --text-main: #ffffff;        /* Primary light text */
+  --text-muted: #cbd5e1;       /* Secondary muted text */
 
-  --accent-blue: #38bdf8;      /* Table-tennis blue */
+  --accent-blue: #10b981;      /* Table-tennis blue */
   --accent-red: #ef4444;       /* Paddle rubber red */
   --accent-orange: #f97316;    /* Training ball orange */
 
   --radius: 14px;
   --max-width: 1120px;
-  --font-main: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-main: "Poppins", sans-serif;
 }
 
 /* ================= RESET & BASE ================= */
