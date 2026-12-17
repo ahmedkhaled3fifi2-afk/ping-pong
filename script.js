@@ -492,3 +492,21 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => navLinks.classList.remove("open"));
   });
 });
+
+const themeBtn = document.getElementById("themeToggle");
+themeBtn.onclick = () => {
+  const light = document.body.classList.toggle("light");
+  themeBtn.textContent = light ? "Dark" : "Light";
+};
+document.getElementById("tossBtn").onclick = () => {
+  const winner= Math.random()< 0.5 ? "player1" : "player2";
+  document.getElementById("tossOut").textContent = `${winner} serves first`;
+};
+
+document.getElementById("calcSpeed").onclick = () => {
+  const kmh= Number(document.getElementById("kmhInput").value);
+  if(!(kmh > 0)) return;
+  const mph = Math.round(kmh*0.621);
+  const ms =Math.round(2.74/ (kmh /3.6) * 1000);
+  document.getElementById("speedOut").textContent =`${mph} mph - crosses 2.74 m in ~${ms}ms (ignoring air drag)`;
+};

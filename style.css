@@ -39,6 +39,38 @@ body {
   line-height: 1.6;
 }
 
+.nav-links {
+  align-items: center;
+}
+
+.theme-btn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 4px 11px;
+  border-radius:6px; 
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+body.light {
+  --bg-main: #f8fafc;
+  --bg-alt: #e3e8f0;
+  --bg-card:#ffffff;
+  --border-color: #cbd5e1;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+}
+
+body.light .navbar,
+body.light .card-formula,
+body.light .sim-readout{
+  background: var(--bg-alt);
+}
+
+
+
 .container {
   width: 92%;
   max-width: var(--max-width);
@@ -527,4 +559,36 @@ body {
   .nav-links.open {
     display: flex;
   }
+}
+.toss {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 0;
+}
+.toss buttton{
+  background:none;
+  font: inherit;
+  cursor: pointer;
+}
+.speed-check {
+  display:flex;
+  flex-wrap:wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+.speed-check input{
+  width:85px;
+  padding:0.6rem;
+  border: 1px solid var(--border-color);
+  border-radius:8px;
+  background:var(--text-main);
+  font: inherit;
+}
+.speed-check button{
+  background: none;
+  font: inherit;
+  cursor:pointer;
 }

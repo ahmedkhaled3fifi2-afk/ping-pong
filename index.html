@@ -22,6 +22,7 @@
         <a href="#champions">Champions</a>
         <a href="#competitions">Competitions</a>
         <a href="#physics">Physics</a>
+        <button class="theme-btn" id="themeToggle">Light</button>
       </nav>
     </div>
   </header>
@@ -162,8 +163,16 @@
 
       <!-- Physics Concepts Cards (Populated from SITE_DATA.physics in script.js) -->
       <div id="physicsGrid" class="card-grid two-col" style="margin-top: 2.5rem;"></div>
+      <div class="speed-check">
+        <label for="KmhInput">shot speed (km/h):</label>
+        <input id=""
+      </div>
     </div>
   </section>
+  <div class="container toss">
+    <button id="tossBtn" class="btn btn-outline"> Who serves first?</button>
+    <span id="tossOut"></span>
+  </div>
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
