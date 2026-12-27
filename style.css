@@ -572,6 +572,7 @@ body.light .sim-readout{
   font: inherit;
   cursor: pointer;
 }
+
 .speed-check {
   display:flex;
   flex-wrap:wrap;
@@ -584,8 +585,9 @@ body.light .sim-readout{
   padding:0.6rem;
   border: 1px solid var(--border-color);
   border-radius:8px;
-  background:var(--text-main);
+  background: var(--bg-card);
   font: inherit;
+  color: var(--text-main)
 }
 .speed-check button{
   background: none;

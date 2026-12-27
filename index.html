@@ -164,13 +164,15 @@
       <!-- Physics Concepts Cards (Populated from SITE_DATA.physics in script.js) -->
       <div id="physicsGrid" class="card-grid two-col" style="margin-top: 2.5rem;"></div>
       <div class="speed-check">
-        <label for="KmhInput">shot speed (km/h):</label>
-        <input id=""
+        <label for="kmhInput">shot speed (km/h): </label>
+        <input id="kmhInput" type="number" value="80" min="1"/>
+        <button id="calcSpeed" class="btn btn-outline" type="button">calculate</button>
+        <span id="speedOut"> </span>
       </div>
     </div>
   </section>
   <div class="container toss">
-    <button id="tossBtn" class="btn btn-outline"> Who serves first?</button>
+    <button id="tossBtn" class="btn btn-outline" style="color: black;"> Who serves first?</button>
     <span id="tossOut"></span>
   </div>
 
